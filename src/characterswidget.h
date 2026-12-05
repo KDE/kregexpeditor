@@ -18,7 +18,7 @@ class CharSelector;
 class QCheckBox;
 
 /**
-   RegExp widget for charcter ranges.
+   RegExp widget for character ranges.
    @internal
 */
 class CharactersWidget : public RegExpWidget

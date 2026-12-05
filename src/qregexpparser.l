@@ -256,7 +256,7 @@ RegExp* parseCharClass( const char* match )
         flushPending = true;
       }
       else if ( ch == QLatin1Char('x') || ch == QLatin1Char('X') ) {
-        // This is a hexidecimal character: \xHHHH
+        // This is a hexadecimal character: \xHHHH
         QString str;
         for ( int j=0; j<4; j++) {
           ch = txt.at(i++);

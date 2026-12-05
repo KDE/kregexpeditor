@@ -16,7 +16,7 @@ class RepeatRegExp;
 class QGridLayout;
 
 /**
-   Widget containging the configuration for a @ref RepeatWidget
+   Widget containing the configuration for a @ref RepeatWidget
    @internal
 */
 class RepeatRangeWindow : public QWidget

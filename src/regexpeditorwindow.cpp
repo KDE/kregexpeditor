@@ -415,7 +415,7 @@ void RegExpEditorWindow::slotSave()
 
 void RegExpEditorWindow::slotSetRegExp(RegExp *regexp)
 {
-    // I have no clue why the following line is necesarry, but if it is not here
+    // I have no clue why the following line is necessary, but if it is not here
     // then the editor area is messed up when calling slotSetRegExp before starting the eventloop.
     qApp->processEvents();
 

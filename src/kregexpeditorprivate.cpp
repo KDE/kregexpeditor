@@ -163,7 +163,7 @@ void KRegExpEditorPrivate::slotUpdateEditor(const QString &txt)
     _updating = true;
     bool ok;
     if (!RegExpConverter::current()->canParse()) {
-        // This can happend if the application set a text through the API.
+        // This can happen if the application set a text through the API.
         // qDebug("cannot parse");
     } else {
         RegExp *result = RegExpConverter::current()->parse(txt, &ok);

@@ -1,7 +1,7 @@
 TODO:
 -----
 
-- Add a match field, there the user can see which parts of the regex will give a submatch
+- Add a match field, where the user can see which parts of the regex will give a submatch
 - Double clicking a regex-widget should select the relevant text in the regexp-input field.
 - Enhance highlighting of text area, two colors are too few.
 - Highlight the regexp string.
@@ -17,16 +17,16 @@ Later wishes:
 - Make the KMultiFormListBox widget support that a line can show several entries.
   Use this feature to show two CharSelectors on one line for selecting a single char
   in the CharacterWidget.
-- Cleanup in the use of repaint(). Several of the repaint() can be update() instead.
+- Cleanup in the use of repaint(). Several of the repaint() calls can be update() instead.
 - add a checker widget, which can show what the regexp matches from a user defined text.
-- add the posibility to travers the widget using the keyboard.
+- add the possibility to traverse the widget using the keyboard.
 - Highlight the dragaccepter on dragEnter
 
 Back references
 ---------------
 - when deleting a compound widget, which has a backreference, what should be done with the
   back reference?
-- cut/past should preserve back reference id, while cut/copy should create
+- cut/paste should preserve back reference id, while cut/copy should create
   a new one.
 - create interface for extracting information about back references.
 

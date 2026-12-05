@@ -126,9 +126,9 @@ QString QtRegExpConverter::toString(TextRangeRegExp *regexp, bool /*markSelectio
         txt.append(elm.first + QLatin1Char('-') + elm.second);
     }
 
-    // Ok, its time to build each part of the regexp, here comes the rule:
+    // Ok, it's time to build each part of the regexp, here comes the rule:
     // if a ']' is one of the characters, then it must be the first one in the
-    // list (after then opening '[' and eventually negation '^')
+    // list (after the opening '[' and eventually negation '^')
     // Next if a '-' is one of the characters, then it must come
     // finally if '^' is one of the characters, then it must not be the first
     // one!
@@ -139,7 +139,7 @@ QString QtRegExpConverter::toString(TextRangeRegExp *regexp, bool /*markSelectio
         res.append(QLatin1StringView("^"));
     }
 
-    // a ']' must be the first character in teh range.
+    // a ']' must be the first character in the range.
     if (foundParenthesis) {
         res.append(QLatin1StringView("]"));
     }

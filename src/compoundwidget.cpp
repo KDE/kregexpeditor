@@ -264,7 +264,7 @@ void CompoundWidget::mouseReleaseEvent(QMouseEvent *event)
     if (event->button() == Qt::LeftButton && QRect(_pixmapPos, _pixmapSize).contains(event->pos())) {
         _hidden = !_hidden;
         _editorWindow->updateContent(nullptr);
-        repaint(); // is this necesary?
+        repaint(); // is this necessary?
         _editorWindow->emitChange();
     } else {
         SingleContainerWidget::mouseReleaseEvent(event);

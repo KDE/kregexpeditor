@@ -121,7 +121,7 @@ void RepeatWidget::paintEvent(QPaintEvent *e)
     painter.drawLine(0, startY, 0, mySize.height() - pw);
     painter.drawLine(mySize.width() - pw, startY, mySize.width() - pw, mySize.height() - pw);
 
-    // buttom line
+    // bottom line
     painter.drawLine(0, mySize.height() - pw, mySize.width() - pw, mySize.height() - pw);
 
     SingleContainerWidget::paintEvent(e);

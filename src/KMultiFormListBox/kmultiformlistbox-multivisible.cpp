@@ -189,7 +189,7 @@ void KMultiFormListBoxMultiVisible::insertElmIntoWidget(KMultiFormListBoxEntry *
 
     showWidget(elm); // scroll to show the new widget.
 
-    // install cut'n'paste functionallity
+    // install cut'n'paste functionality
     new CCP(this, elm);
 }
 
@@ -231,7 +231,7 @@ void KMultiFormListBoxMultiVisible::showIndexList(KMultiFormListBoxEntry *elm)
 }
 
 //----------------------------------------------------------------------
-// Scroll to the loaction of the given KMultiFormListBoxEntry element.
+// Scroll to the location of the given KMultiFormListBoxEntry element.
 //----------------------------------------------------------------------
 void KMultiFormListBoxMultiVisible::showWidget(KMultiFormListBoxEntry *elm)
 {

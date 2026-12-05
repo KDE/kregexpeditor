@@ -51,7 +51,7 @@ void Verifier::setCaseSensitive(bool b)
 }
 
 /**
-   set minimal mathcing
+   set minimal matching
 */
 void Verifier::setMinimal(bool b)
 {
@@ -60,7 +60,7 @@ void Verifier::setMinimal(bool b)
     }
 }
 
-// Qt anchors do not work for <pre>...</pre>, thefore scrolling to next/prev match
+// Qt anchors do not work for <pre>...</pre>, therefore scrolling to next/prev match
 // do not work. Enable this when they work.
 // void Verifier::gotoFirst()
 // {

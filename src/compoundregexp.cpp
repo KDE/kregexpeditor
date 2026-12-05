@@ -58,7 +58,7 @@ bool CompoundRegExp::load(const QDomElement &top, const QString &version)
 {
     Q_ASSERT(top.tagName() == QStringLiteral("Compound"));
     QString str = top.attribute(QStringLiteral("hidden"), QStringLiteral("0"));
-    _hidden = true; // alway hidden. (str == QStringLiteral("1") );
+    _hidden = true; // always hidden. (str == QStringLiteral("1") );
 
     str = top.attribute(QStringLiteral("allowReplace"), QStringLiteral("0"));
     _allowReplace = (str == QStringLiteral("1"));
@@ -105,6 +105,6 @@ bool CompoundRegExp::operator==(const RegExp &other) const
     // Note the order is important in the comparison below.
     // Using other as the first argument, means that
     // the following will be evaluated: other.operator== rather than (*child).operator==
-    // This means that if other is a CompoundRegExp too, then this level will be striped.
+    // This means that if other is a CompoundRegExp too, then this level will be stripped.
     return other == *_child;
 }

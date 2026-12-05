@@ -23,7 +23,7 @@ public Q_SLOTS:
     void setCaseSensitive(bool);
     void setMinimal(bool);
 
-    // I have no way of telling the current paragrahp when highlighting - thefore scrolling to next/prev match
+    // I have no way of telling the current paragraph when highlighting - therefore scrolling to next/prev match
     // do not work. Enable this when they work.
     // void gotoFirst();
     // void gotoPrev();

@@ -78,7 +78,7 @@ void MultiContainerWidget::addNewChild(DragAccepter *accepter, RegExpWidget *chi
             _children.insert(i + 2, accepter);
 
             // These two show's must come here otherwise a paintevent
-            // will be invoked, where the invariant, that a accepter is located at
+            // will be invoked, where the invariant, that an accepter is located at
             // every second element.
             child->show();
             accepter->show();

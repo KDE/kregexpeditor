@@ -89,14 +89,14 @@ void ConcWidget::paintEvent(QPaintEvent *e)
     Q_ASSERT(_children.count() == 1 || (_children.count() >= 3 && dynamic_cast<DragAccepter *>(_children.at(_children.count() - 1))));
 
     if (_children.count() == 1) {
-        // There is only an accepter, lets give it all the space.
+        // There is only an accepter, let's give it all the space.
         _children.at(0)->setGeometry(0, 0, size().width(), size().height());
     } else {
         QSize myReqSize = sizeHint();
         QSize mySize(qMax(myReqSize.width(), size().width()), qMax(myReqSize.height(), size().height()));
 
         // If the widget needs less space than it can get then this space should
-        // be given to the leftmost and rightmost accepter. So lets calculate
+        // be given to the leftmost and rightmost accepter. So let's calculate
         // this extra space.
         int extra = 0;
         if (size().width() > myReqSize.width()) {
@@ -297,7 +297,7 @@ void ConcWidget::applyRegExpToSelection(RegExpType type)
 
 bool ConcWidget::isSelected() const
 {
-    // A ConcWidget should be considered selected when all its elements has been selected
+    // A ConcWidget should be considered selected when all its elements have been selected
     // otherwise empty ConcWidgets may be left behind when for example selection is deleted.
     bool allSelected = true;
     QList<RegExpWidget *>::const_iterator it = _children.constBegin();

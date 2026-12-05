@@ -69,7 +69,7 @@ QSize AltnWidget::sizeHint() const
 {
     QList<RegExpWidget *>::const_iterator it = _children.constBegin();
     // Skip the first child, as we only need half of the size of the first and the
-    // last drag accepter. Does, however, not apply when there only is onw child.
+    // last drag accepter. Does, however, not apply when there only is one child.
     if (_children.count() != 1) {
         ++it;
     }

@@ -118,7 +118,7 @@ public:
     */
     virtual QRect selectionRect() const;
 
-    /** Selects the RegExp widget and all its chidlren*/
+    /** Selects the RegExp widget and all its children*/
     virtual void selectWidget(bool sel);
 
     /*======================================================================

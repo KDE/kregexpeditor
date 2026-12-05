@@ -184,7 +184,7 @@ atom : TOK_LeftParen expression TOK_RightParent {
 
 char : TOK_Char { 
        if ( $<ch>1 == '{' || $<ch>1 == '}' || $<ch>1 == '[' || $<ch>1 == ']' || $<ch>1 == '\\' ) {
-          yyerror( scanner, context, "illigal character - needs escaping" );
+          yyerror( scanner, context, "illegal character - needs escaping" );
        }
        $<regexp>$ = new TextRegExp( false, QString::fromLocal8Bit("%1").arg($<ch>1)); 
      }

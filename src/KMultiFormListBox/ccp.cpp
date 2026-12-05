@@ -32,7 +32,7 @@ void CCP::install(QObject *elm)
     if (!children.isEmpty()) {
         for (int i = 0; i < children.size(); ++i) {
             if (children.at(i)->inherits("KMultiFormListBoxMultiVisible")) {
-                // Stop if the widget is an KMultiFormListBox, as this widget has its own cut/copy/paste
+                // Stop if the widget is a KMultiFormListBox, as this widget has its own cut/copy/paste
             } else {
                 install(children.at(i));
             }

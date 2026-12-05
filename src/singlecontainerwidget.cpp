@@ -75,7 +75,7 @@ RegExpWidget *SingleContainerWidget::widgetUnderPoint(QPointF globalPos, bool ju
     if (wid) {
         return wid;
     } else {
-        // The child didn't contain the point, then lets see if this widget
+        // The child didn't contain the point, then let's see if this widget
         // itself does.
         return RegExpWidget::widgetUnderPoint(globalPos, justVisibleWidgets);
     }
