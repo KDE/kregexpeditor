@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: playground-utils-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-05 21:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -439,7 +439,7 @@ msgstr ""
 #: kregexpeditorprivate.cpp:109
 #, kde-format
 msgid "ASCII syntax:"
-msgstr "ASCII sözdizimi:"
+msgstr "ASCII söz dizimi:"
 
 #: kregexpeditorprivate.cpp:123
 #, kde-format
@@ -707,8 +707,8 @@ msgstr ""
 "belirlenebilir; örneğin, 2–4 kere yapılacağı belirtilmişse, 5 kere "
 "eşleştirilir veya en az bir kere eşleşecektir.<br />Örnekler:<br /"
 "><i>Herhangi</i> bir zamanda eşleşeceği belirttiyseniz ve içerik <tt>abc</"
-"tt>’yi çevreliyorsa bu <i>düzenli ifade ögesi</i>, boş dizi ile eşleşecek, "
-"<tt>abc</tt> dizisi, <tt>abcabc</tt> ile ve <tt>abcabcabcabc</tt> ile de "
+"tt>’yi çevreliyorsa bu <i>düzenli ifade ögesi</i>, boş dizge ile eşleşecek, "
+"<tt>abc</tt> dizgesi, <tt>abcabc</tt> ile ve <tt>abcabcabcabc</tt> ile de "
 "eşleşecektir.</qt>"
 
 #: regexpbuttons.cpp:83
