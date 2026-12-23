@@ -1,7 +1,7 @@
 # translation of kregexpeditor.po to Latvian
 # Copyright (C) 2007 Free Software Foundation, Inc.
 #
-# Rihards Prieditis <RPrieditis@inbox.lv>, 2007.
+# SPDX-FileCopyrightText: 2007, 2026 Rihards Priedītis <rprieditis@gmail.com>
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
 msgid ""
@@ -9,8 +9,8 @@ msgstr ""
 "Project-Id-Version: kregexpeditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 03:01+0000\n"
-"PO-Revision-Date: 2025-03-04 18:57+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr "Rihards Priedītis, Toms Trasūns"
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "RPrieditis@inbox.lv, toms.trasuns@posteo.net"
+msgstr "rprieditis@gmail.com, toms.trasuns@posteo.net"
 
 #: altnwidget.cpp:25 altnwidget.cpp:34 regexpbuttons.cpp:82
 #, kde-format
@@ -105,7 +105,7 @@ msgstr "Neatbilst te norādītajām rakstzīmēm"
 #: characterswidget.cpp:279
 #, kde-format
 msgid "Predefined Character Ranges"
-msgstr "Definētie rakstzīmju apgabali"
+msgstr "Iepriekš definēti rakstzīmju diapazoni"
 
 #: characterswidget.cpp:283
 #, kde-format
@@ -146,7 +146,7 @@ msgstr "Ne atstarpes rakstzīme"
 #: characterswidget.cpp:298
 #, kde-format
 msgid "Single Characters"
-msgstr "Viena rakstzīme"
+msgstr "Atsevišķas rakstzīmes"
 
 #: characterswidget.cpp:310 characterswidget.cpp:331
 #, kde-format
@@ -156,7 +156,7 @@ msgstr "Vairāk ierakstu"
 #: characterswidget.cpp:318
 #, kde-format
 msgid "Character Ranges"
-msgstr "Rakstzīmju apgabali"
+msgstr "Rakstzīmju diapazoni"
 
 #: characterswidget.cpp:412
 #, kde-format
@@ -192,7 +192,7 @@ msgstr "Zvana rakstzīme (\\a)"
 #: charselector.cpp:50
 #, kde-format
 msgid "The Form Feed Character (\\f)"
-msgstr "Formas straumes rakstzīme (\\f)"
+msgstr "Lapas padeves rakstzīme (\\f)"
 
 #: charselector.cpp:50
 #, kde-format
@@ -228,7 +228,7 @@ msgstr "&Apraksts:"
 #, kde-format
 msgctxt "@option:check"
 msgid "&Automatically replace using this item"
-msgstr "&Automātiski aizvietot, izmantojot šo vienumu"
+msgstr "&Automātiski aizstāt, izmantojot šo vienumu"
 
 #: compoundwidget.cpp:50
 #, kde-format
@@ -236,13 +236,13 @@ msgid ""
 "When the content of this box is typed in to the ASCII line,<br />this box "
 "will automatically be added around it,<br />if this check box is selected."
 msgstr ""
-"Ja atzīmēts, šī lodziņā saturu ievadot ASCII rindā,<br/>ap to automātiski "
+"Ja atzīmēts, šī lodziņa saturu ievadot ASCII rindā,<br/>ap to automātiski "
 "tiks pievienots lodziņš."
 
 #: compoundwidget.cpp:115
 #, kde-format
 msgid "Configure Compound"
-msgstr "Konfigurēt apvienojumus"
+msgstr "Konfigurēt apvienojumu"
 
 #: emacsregexpconverter.cpp:66
 #, kde-format
@@ -260,7 +260,8 @@ msgid ""
 "Your regular expression is invalid, due to something preceding a 'line "
 "start'."
 msgstr ""
-"Jūsu regulārā izteiksme nav derīga, jo kaut kas atrodas pirms „rinda sākuma“."
+"Jūsu regulārā izteiksme nav derīga, jo kaut kas atrodas pirms „rindas "
+"sākuma“."
 
 #: errormap.cpp:38 errormap.cpp:49 errormap.cpp:60
 #, kde-format
@@ -279,8 +280,8 @@ msgid ""
 "Your regular expression is invalid. 'Look Ahead' regular expression must be "
 "the last sub expression."
 msgstr ""
-"Jūsu regulārā izteiksme nav derīga. „Uz priekšu skaties“ regulārai "
-"izteiksmei jāsatur pēdējo apakšizteiksmi."
+"Jūsu regulārā izteiksme nav derīga. Skatīšanās uz priekšu regulārajai "
+"izteiksmei jābūt pēdējai apakšizteiksmei."
 
 #: infopage.cpp:22
 #, kde-format
@@ -301,7 +302,7 @@ msgid ""
 "regular expression is, then it might be a good idea to read <a href=\"doc://"
 "whatIsARegExp\">the introduction to regular expressions</a>.<br />"
 msgstr ""
-"<h1>Regulāro izteiksmju redaktors</h1><p>Tas, ko jūs patreiz redzat, ir "
+"<h1>Regulāro izteiksmju redaktors</h1><p>Tas, ko jūs pašreiz redzat, ir "
 "<i>Regulāro izteiksmju</i> redaktors.</p><p>Augšējās daļas vidū ir "
 "rediģēšanas laukums, apakšējā daļā ir pārbaudes logs, kurā jūs varat "
 "izmēģināt savas regulāras izteiksmes. Pogu rinda satur rediģēšanas darbības. "
@@ -309,8 +310,8 @@ msgstr ""
 "peles klikšķi norādiet, kur rediģēšanas laukā vēlaties ievietot vienumu.</"
 "p><p>Sīkāku redaktora aprakstu varat atrast <a href=\"doc://\">informācijas "
 "lapās</a></p><h2>Kas ir regulāra izteiksme?</h2>Ja jūs nezināt, kas ir "
-"regulāra izteiksme, par to varat varat izlasīt <a href=\"doc://whatIsARegExp"
-"\">ievadā par regulārajām izteiksmēm.</a>.<br />"
+"regulāra izteiksme, par to varat izlasīt <a href=\"doc://whatIsARegExp"
+"\">ievadā par regulārajām izteiksmēm</a>.<br />"
 
 #: KMultiFormListBox/ccp.cpp:58
 #, kde-format
@@ -362,12 +363,12 @@ msgstr "Dzēst"
 #: KMultiFormListBox/kmultiformlistbox-windowed.cpp:66
 #, kde-format
 msgid "Up"
-msgstr "Augšā"
+msgstr "Augšup"
 
 #: KMultiFormListBox/kmultiformlistbox-windowed.cpp:72
 #, kde-format
 msgid "Down"
-msgstr "Apakšā"
+msgstr "Lejup"
 
 #: KMultiFormListBox/kmultiformlistbox-windowed.cpp:152
 #, kde-format
@@ -387,7 +388,7 @@ msgstr "Pievienot"
 #: KMultiFormListBox/widgetwindow.cpp:35
 #, kde-format
 msgid "Widget Configuration"
-msgstr "Logdaļas konfigurācija"
+msgstr "Logrīka konfigurācija"
 
 #: kregexpeditorprivate.cpp:47
 #, kde-format
@@ -426,15 +427,15 @@ msgid ""
 "<i>debug</i> your regular expressions</p>"
 msgstr ""
 "<p>Rakstiet tekstu logā, lai redzētu, kādas sakritības regulārā izteiksme "
-"atrod.</p><p>Katra otrā sakritība tiks atzīmēta sarkanā krāsa, bet katra "
-"cita sakritība zilā, lai jūs varētu tās viegli atšķirt.</p><p>Ja atlasīsiet "
-"daļu no regulāras izteiksmes redaktora logā, tad programma šo daļu izcels. "
-"Tas ļaus <i>atkļūdot</i> jūsu regulārās izteiksmes.</p>"
+"atrod.</p><p>Katra otrā sakritība tiks iekrāsota sarkanā krāsā, bet pārējās "
+"— zilā, lai jūs varētu tās viegli atšķirt.</p><p>Ja atlasīsiet daļu no "
+"regulāras izteiksmes redaktora logā, tad programma šo daļu izcels. Tas ļaus "
+"<i>atkļūdot</i> jūsu regulārās izteiksmes.</p>"
 
 #: kregexpeditorprivate.cpp:109
 #, kde-format
 msgid "ASCII syntax:"
-msgstr "&ASCII sintakse:"
+msgstr "ASCII sintakse:"
 
 #: kregexpeditorprivate.cpp:123
 #, kde-format
@@ -445,10 +446,10 @@ msgid ""
 "by using the graphical editor, and by typing the regular expression in this "
 "line edit.</p>"
 msgstr ""
-"<p>Šī ir regulārās izteiksmes ASCII sintakse. Ja esat programmētājs un jums "
-"ir jāizstrādā regulāra izteiksme, tad jums interesēs tikai šī daļa.</"
-"p><p>Jūs varat izstrādāt regulārās izteiksmes gan ar grafisko redaktoru, gan "
-"ievadot tekstu.</p>"
+"<p>Šī ir regulārā izteiksme ASCII sintaksē. Visticamāk, tā jūs interesēs "
+"tikai tad, ja esat programmētājs un jums jāizstrādā regulāra izteiksme, "
+"izmantojot QRegExp.</p><p>Regulāro izteiksmi varat izstrādāt gan ar grafisko "
+"redaktoru, gan ierakstot to šajā rindiņā.</p>"
 
 #: kregexpeditorprivate.cpp:347
 #, kde-format
@@ -495,8 +496,8 @@ msgid ""
 "complex or matches a lot of time, this may be very slow."
 msgstr ""
 "Šī opcija liks programmai veikt pārbaudi pie katras rediģēšanas darbības. Ja "
-"pārbaudes logs satur tekstu vai ja regulārā izteiksme ir pārāk sarežģīta, "
-"vai arī izvada daudz sakritību, tad pārbaude var būt lēna."
+"pārbaudes logs satur daudz teksta vai ja regulārā izteiksme ir pārāk "
+"sarežģīta, vai arī izvada daudz sakritību, tad pārbaude var būt lēna."
 
 #: kregexpeditorwindow.cpp:115
 #, kde-format
@@ -546,7 +547,7 @@ msgstr "Regulāro izteiksmju redaktors"
 #: main.cpp:30
 #, kde-format
 msgid "(c) 2002-2003 Jesper K. Pedersen"
-msgstr "(c) 2002—2003 Jesper K. Pedersen"
+msgstr "(c) 2002–2003 Jesper K. Pedersen"
 
 #: main.cpp:31
 #, kde-format
@@ -604,12 +605,12 @@ msgid ""
 msgstr ""
 "<p>Regulārās izteiksmes ar atsaukšanos atpakaļ nav atbalstītas.</p><p><tt>"
 "\\1</tt>, <tt>\\2</tt>, ... ir <i>atsauces atpakaļ</i>, kas nozīmē, ka tās "
-"norāda uz iepriekšējām atbilsmēm. Diemžēl šī redaktora versija to neatbalsta."
-"</p><p>Grafiskajā apgabalā ir ievietots teksts <b>%1</b>. Šī darbība ir "
-"aprisinājums, lai nodrošinātu, ka programma vispār spēj apstrādāt regulāro "
-"izteiksmi — līdz ar to, tiklīdz grafiskajā apgabalā rediģēsiet regulāro "
-"izteiksmi, atsauce atpakaļ tiks vienkārši aizvietota ar atbilstošu tekstu <b>"
-"%2</b>.</p>"
+"norāda uz iepriekšējām atbilstībām. Diemžēl šī redaktora versija to "
+"neatbalsta.</p><p>Grafiskajā apgabalā ir ievietots teksts <b>%1</b>. Šī "
+"darbība ir apiešanas risinājums, lai nodrošinātu, ka programma vispār spēj "
+"apstrādāt regulāro izteiksmi — līdz ar to, tiklīdz grafiskajā apgabalā "
+"rediģēsiet regulāro izteiksmi, atsauce atpakaļ tiks aizstāta ar burtisku "
+"teksta <b>%2</b> meklēšanu.</p>"
 
 #: qregexpparser.y:214
 #, kde-format
@@ -633,10 +634,9 @@ msgid ""
 msgstr ""
 "<p>Nomainīs redaktora stāvokli uz <i>atlases stāvokli</i>.</p><p>Šai "
 "stāvoklī jūs neievietosiet <i>regulārās izteiksmes vienumus</i>, bet gan tos "
-"atlasīsiet. Lai atlasītu vienumus, nospiediet kreiso peles taustiņu un "
-"velciet pāri vienumiem.</p><p>Kad jums būs pietiekams daudzums vienumu, jūs "
-"varat izmantot izgriezt/kopēt/ielīmēt. Šīs funkcijas atrodas peles labās "
-"pogas izvēlnē.</p>"
+"atlasīsiet. Lai atlasītu vienumus, nospiediet peles kreiso pogu un velciet "
+"pāri vienumiem.</p><p>Kad vienumi ir atlasīti, varat izmantot izgriezt/kopēt/"
+"ielīmēt. Šīs funkcijas atrodas peles labās pogas izvēlnē.</p>"
 
 #: regexpbuttons.cpp:49
 #, kde-format
@@ -651,12 +651,12 @@ msgid ""
 "characters)</qt>"
 msgstr ""
 "<qt>Ievietos teksta lauku, kurā varat ierakstīt tekstu. Ierakstītais teksts "
-"tiks meklēts precīzi tāds. (Jums nevajadzēs izbēgt no rakstzīmēm)</qt>"
+"tiks meklēts burtiski (t. i., rakstzīmēm nav jālieto atsoļa secības).</qt>"
 
 #: regexpbuttons.cpp:56
 #, kde-format
 msgid "A single character specified in a range"
-msgstr "Rakstzīme, norādīta apgabalā"
+msgstr "Viena rakstzīme no norādīta diapazona"
 
 #: regexpbuttons.cpp:57
 #, kde-format
@@ -665,9 +665,9 @@ msgid ""
 "you insert this widget a dialog box will appear, which lets you specify "
 "which characters this <i>regexp item</i> will match.</p>"
 msgstr ""
-"<p>Meklēs vienu rakstzīmi no definēta apgabala.</p><p>Kad jūs ievietosiet "
-"logdaļu, atvērsies lodziņš, kurā varēsiet norādīt rakstzīmes, ar kurām "
-"salīdzināt <i>regulārās izteiksmes vienumu</i>.</p>"
+"<p>Meklēs vienu rakstzīmi no iepriekš definēta diapazona.</p><p>Kad "
+"ievietosiet šo logrīku, atvērsies dialoglodziņš, kurā varēsiet norādīt "
+"rakstzīmes, ar kurām salīdzināt <i>regulārās izteiksmes vienumu</i>.</p>"
 
 #: regexpbuttons.cpp:62
 #, kde-format
@@ -682,7 +682,7 @@ msgstr "<qt>Meklēs jebkuru vienu rakstzīmi</qt>"
 #: regexpbuttons.cpp:67
 #, kde-format
 msgid "Repeated content"
-msgstr "Atkārtotais saturus"
+msgstr "Atkārtotais saturs"
 
 #: regexpbuttons.cpp:68
 #, kde-format
@@ -698,12 +698,12 @@ msgid ""
 msgstr ""
 "<qt>Šis <i>regulāras izteiksmes vienums</i> atkārtos <i>regulārās izteiksmes "
 "vienumus</i>, kurus ieskauj norādītu reižu skaitu.<br />Atkārtošanas skaitu "
-"varat norādīt, izmantojot apgabalus. Varat norādīt, ka jāsakrīt no 2 līdz 4 "
+"varat norādīt, izmantojot diapazonus. Varat norādīt, ka jāsakrīt no 2 līdz 4 "
 "reizēm vai precīzi 5 reizes, vai ka jāsakrīt vismaz vienu reizi.<br /"
 ">Piemēri:<br />ja norādāt, ka jāsakrīt <i>jebkuru</i> reižu skaitu, bet "
 "iekļaujošais saturs ir <tt>abc</tt>, tad <i>regulārās izteiksmes vienums</i> "
 "meklēs tukšu virkni, virkni <tt>abc</tt>, tad virkni <tt>abcabc</tt>, tad "
-"virkni<tt>abcabcabcabc</tt> utt.</qt>"
+"virkni <tt>abcabcabcabc</tt> utt.</qt>"
 
 #: regexpbuttons.cpp:83
 #, kde-format
@@ -712,9 +712,9 @@ msgid ""
 "p><p>Alternatives are specified by placing <i>regexp items</i> on top of "
 "each other inside this widget.</p>"
 msgstr ""
-"<p>Šis <i>regulārās izteiksmes vienums</i> salīdzinās visas alternatīvas.</"
-"p><p>Alternatīvas varat norādīt, logdaļā <i>regulārās izteiksmes</i> "
-"novietojot vienu virs otras.</p>"
+"<p>Šis <i>regulārās izteiksmes vienums</i> atbilst jebkurai no savām "
+"alternatīvām.</p><p>Alternatīvas norāda, šajā logrīkā novietojot "
+"<i>regulārās izteiksmes vienumus</i> vienu virs otra.</p>"
 
 #: regexpbuttons.cpp:90
 #, kde-format
@@ -730,11 +730,11 @@ msgid ""
 "especially useful if you load a predefined <i>regexp item</i> that you "
 "perhaps do not care about the inner workings of.</qt>"
 msgstr ""
-"<qt>Šī <i>regulārā izteiksme</i> kalpo diviem nolūkiem:<ul><li>Ļauj sakļaut "
-"lielu <i>regulārās izteiksmes vienumu</i> mazā lodziņā, lai vieglāk "
-"pārskatītu lielus <i>regulāras izteiksmes vienumus</i>. Tas ir īpaši "
-"noderīgi, ja izmantojat jau definētus <i>regulārās izteiksmes vienumus</i>, "
-"par kuru uzbūvi zināt nevēlaties.</qt>"
+"<qt>Šis <i>regulārās izteiksmes vienums</i> kalpo diviem nolūkiem:"
+"<ul><li>Ļauj sakļaut lielu <i>regulārās izteiksmes vienumu</i> mazā lodziņā, "
+"lai vieglāk pārskatītu lielus <i>regulāras izteiksmes vienumus</i>. Tas ir "
+"īpaši noderīgi, ja izmantojat jau definētus <i>regulārās izteiksmes "
+"vienumus</i>, par kuru uzbūvi zināt nevēlaties.</qt>"
 
 #: regexpbuttons.cpp:98
 #, kde-format
@@ -754,7 +754,7 @@ msgstr "Rindas beigas"
 #: regexpbuttons.cpp:101
 #, kde-format
 msgid "<qt>This will match the end of a line.</qt>"
-msgstr "<qt>Meklēs rindas beigām.</qt>"
+msgstr "<qt>Meklēs rindas beigas.</qt>"
 
 #: regexpbuttons.cpp:106
 #, kde-format
@@ -772,7 +772,7 @@ msgstr ""
 #: regexpbuttons.cpp:112
 #, kde-format
 msgid "Non Word boundary"
-msgstr "Ne vārdu robeža"
+msgstr "Ne vārda robeža"
 
 #: regexpbuttons.cpp:113
 #, kde-format
@@ -824,7 +824,7 @@ msgstr "Trūkst atlases"
 #: regexpeditorwindow.cpp:268
 #, kde-format
 msgid "There is no widget under cursor."
-msgstr "Zem kursora nav logdaļas"
+msgstr "Zem kursora nav logrīka."
 
 #: regexpeditorwindow.cpp:268
 #, kde-format
@@ -854,7 +854,7 @@ msgstr "&Rediģēt"
 #: regexpeditorwindow.cpp:336
 #, kde-format
 msgid "&Save Regular Expression..."
-msgstr "&Saglabāt regulāro izteiksmi"
+msgstr "&Saglabāt regulāro izteiksmi..."
 
 #: regexpeditorwindow.cpp:376
 #, kde-format
@@ -892,8 +892,8 @@ msgid ""
 "<p>Value for attribute <b>%1</b> was not an integer for element <b>%2</b></"
 "p><p>It contained the value <b>%3</b></p>"
 msgstr ""
-"<p>Atribūta vērtība <b>%1</b> nav elementa <b>%2</b> skaitlis.</p><p>Tas "
-"satur vērtību <b>%3</b></p>"
+"<p>Atribūta <b>%1</b> vērtība elementam <b>%2</b> nav vesels skaitlis.</"
+"p><p>Tā saturēja vērtību <b>%3</b></p>"
 
 #: repeatregexp.cpp:52 repeatregexp.cpp:63 textrangeregexp.cpp:136
 #: textregexp.cpp:42 widgetfactory.cpp:152 widgetfactory.cpp:183
@@ -966,9 +966,9 @@ msgstr[2] "Atkārtots vismaz %1 reižu"
 #, kde-format
 msgid "Repeated at Most 1 Time"
 msgid_plural "Repeated at Most %1 Times"
-msgstr[0] "Atkārtots augstākais %1 reizi"
-msgstr[1] "Atkārtots augstākais %1 reizes"
-msgstr[2] "Atkārtots augstākais %1 reižu"
+msgstr[0] "Atkārtots ne vairāk kā %1 reizi"
+msgstr[1] "Atkārtots ne vairāk kā %1 reizes"
+msgstr[2] "Atkārtots ne vairāk kā %1 reižu"
 
 #: repeatwidget.cpp:291
 #, kde-format
@@ -988,13 +988,12 @@ msgstr "Atkārtots no %1 līdz %2 reizēm"
 msgid ""
 "<p>Invalid sub element to element <b>TextRange</b>. Tag was <b>%1</b></p>"
 msgstr ""
-"<p>Nederīgs elementa <b>Teksta apgabals</b> apakšelements. Birka bija <b>%1</"
-"b></p>"
+"<p>Nederīgs elementa <b>TextRange</b> apakšelements. Birka bija <b>%1</b></p>"
 
 #: textregexp.cpp:42
 #, kde-format
 msgid "<p>Element <b>Text</b> did not contain any textual data.</p>"
-msgstr "<p>Elements <b>Teksts</b> nesatur teksta datus.</p>"
+msgstr "<p>Elements <b>Text</b> nesatur teksta datus.</p>"
 
 #: userdefinedregexps.cpp:55
 #, kde-format
@@ -1004,7 +1003,7 @@ msgstr "Lietotāja definēts"
 #: userdefinedregexps.cpp:76
 #, kde-format
 msgid "general"
-msgstr "pamata"
+msgstr "vispārīgi"
 
 #: userdefinedregexps.cpp:90
 #, kde-format
@@ -1049,7 +1048,7 @@ msgstr "<p>Nezināma birka, lasot XML. Birka: <b>%1</b></p>"
 #: widgetfactory.cpp:174
 #, kde-format
 msgid "Error while loading regular expression from XML."
-msgstr "Kļūda, ielādējot regulāro izteiksmi no XML"
+msgstr "Kļūda, ielādējot regulāro izteiksmi no XML."
 
 #: widgetfactory.cpp:175
 #, kde-format
