@@ -30,6 +30,10 @@
   <name xml:lang="ru">KRegexpEditor</name>
   <name xml:lang="sk">KRegexpEditor</name>
   <name xml:lang="sl">KRegexpEditor</name>
+  <name xml:lang="sr">К‑уређивач-региза</name>
+  <name xml:lang="sr-Latn">K‑uređivač-regiza</name>
+  <name xml:lang="sr-ijekavian">К‑уређивач-региза</name>
+  <name xml:lang="sr-ijekavianlatin">K‑uređivač-regiza</name>
   <name xml:lang="tr">K Düzenli İfade Düzenleyicisi</name>
   <name xml:lang="uk">KRegExpEditor</name>
   <name xml:lang="zh-TW">KRegexpEditor</name>
@@ -55,6 +59,10 @@
   <summary xml:lang="ru">Редактирование регулярных выражений</summary>
   <summary xml:lang="sk">Úprava regulárnych výrazov</summary>
   <summary xml:lang="sl">Urejanje regularnega izraza</summary>
+  <summary xml:lang="sr">Уређујте регуларне изразе</summary>
+  <summary xml:lang="sr-Latn">Uređujte regularne izraze</summary>
+  <summary xml:lang="sr-ijekavian">Уређујте регуларне изразе</summary>
+  <summary xml:lang="sr-ijekavianlatin">Uređujte regularne izraze</summary>
   <summary xml:lang="tr">Düzenli ifadeleri düzenleyin</summary>
   <summary xml:lang="ug">مۇنتىزىم ئىپادە تەھرىر</summary>
   <summary xml:lang="uk">Редагування формального виразу</summary>
@@ -82,6 +90,10 @@
     <p xml:lang="ru">KRegexpEditor — лёгкое приложение KDE, помогающее создавать, проверять и совершенствовать регулярные выражения. Интерактивный визуальный интерфейс выделяет совпадения в реальном времени, поддерживает основные возможности синтаксиса регулярных выражений и предлагает удобные инструменты для построения сложных шаблонов без заучивания всех правил.</p>
     <p xml:lang="sk">KRegexpEditor je nenáročná aplikácia KDE navrhnutá na jednoduchú tvorbu, testovanie a vylepšovanie regulárnych výrazov. Poskytuje interaktívne vizuálne rozhranie, ktoré zvýrazňuje zhody v reálnom čase, podporuje bežné funkcie syntaxe regulárnych výrazov a ponúka užitočné nástroje na tvorbu zložitých vzorov bez nutnosti zapamätania si každého pravidla.</p>
     <p xml:lang="sl">KRegexpEditor je lahka aplikacija za KDE, zasnovana za enostavno ustvarjanje, testiranje in izpopolnjevanje regularnih izrazov. Ponuja interaktivni vizualni vmesnik, ki sproti označuje ujemanja, podpira običajne funkcije sintakse regularnih izrazov in ponuja uporabna orodja za gradnjo kompleksnih vzorcev, ne da bi si morali zapomniti vsako pravilo.</p>
+    <p xml:lang="sr">К‑уређивач-региза је лаган КДЕ програм који вам помаже да лако правите, испробавате и дотерујете регуларне изразе. Пружа интерактивно визуелно сучеље које у стварном времену истиче поклапања, подржава уобичајене могућности синтаксе региза и нуди корисне алатке за састављање сложених образаца без памћења сваког правила.</p>
+    <p xml:lang="sr-Latn">K‑uređivač-regiza je lagan KDE program koji vam pomaže da lako pravite, isprobavate i doterujete regularne izraze. Pruža interaktivno vizuelno sučelje koje u stvarnom vremenu ističe poklapanja, podržava uobičajene mogućnosti sintakse regiza i nudi korisne alatke za sastavljanje složenih obrazaca bez pamćenja svakog pravila.</p>
+    <p xml:lang="sr-ijekavian">К‑уређивач-региза је лаган КДЕ програм који вам помаже да лако правите, испробавате и дотјерујете регуларне изразе. Пружа интерактивно визуелно сучеље које у стварном времену истиче поклапања, подржава уобичајене могућности синтаксе региза и нуди корисне алатке за састављање сложених образаца без памћења сваког правила.</p>
+    <p xml:lang="sr-ijekavianlatin">K‑uređivač-regiza je lagan KDE program koji vam pomaže da lako pravite, isprobavate i dotjerujete regularne izraze. Pruža interaktivno vizuelno sučelje koje u stvarnom vremenu ističe poklapanja, podržava uobičajene mogućnosti sintakse regiza i nudi korisne alatke za sastavljanje složenih obrazaca bez pamćenja svakog pravila.</p>
     <p xml:lang="tr">K Düzenli İfade Düzenleyicisi, düzenli ifadeleri kolayca oluşturmanıza, sınamanıza ve geliştirmenize yardımcı olmak için tasarlanmış hafif bir KDE uygulamasıdır. Eşleşmeleri gerçek zamanlı olarak vurgulayan etkileşimli bir görsel arayüz sunar, yaygın düzenli ifade söz dizimi özelliklerini destekler ve her kuralı ezberlemeden karmaşık kalıplar oluşturmanıza yardımcı araçlar sunar.</p>
     <p xml:lang="uk">KRegexpEditor є невибагливою до ресурсів програмою KDE, яку розроблено для допомоги у створенні, перевірці та удосконаленні формальних виразів. У ній реалізовано інтерактивний візуальний інтерфейс, який інтерактивно підсвічує відповідники, підтримує загальні можливості синтаксису формальних виразів і пропонує корисні інструменти для побудови складних взірців без потреби у запам'ятовуванні кожного з правил.</p>
     <p xml:lang="zh-TW">KRegexpEditor 是一個設計來幫您建立、測試或修改正則表達式的輕量級 KDE 應用程式。它提供互動式突顯介面，即時突顯相符處，支援常見正則表達式功能，且提供實用工具幫助您建構複雜表達式而不用記住所有規則。</p>
