@@ -1,0 +1,1131 @@
+# translation of kregexpeditor.po to Srpski
+# translation of kregexpeditor.po to Serbian
+#
+# Chusslove Illich <caslav.ilic@gmx.net>, 2003.
+# Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004.
+# Slobodan Simic <slsimic@gmail.com>, 2005.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kregexpeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 03:01+0000\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavian\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: KBabel 1.10.2\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Часлав Илић,Немања Хиршл"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "chaslav@sezampro.yu,nemhirsl@gmail.com"
+
+#: altnwidget.cpp:25 altnwidget.cpp:34 regexpbuttons.cpp:82
+#, kde-format
+msgid "Alternatives"
+msgstr "Алтернативе"
+
+#: altnwidget.cpp:206
+#, kde-format
+msgid "Selecting several alternatives is currently not supported."
+msgstr "Бирање више алтернатива тренутно није подржано."
+
+#: altnwidget.cpp:208
+#, kde-format
+msgid "Selection Invalid"
+msgstr "Избор је неисправан"
+
+#: characterswidget.cpp:102
+#, kde-format
+msgid "- A word character\n"
+msgstr "— знак ријечи\n"
+
+#: characterswidget.cpp:106
+#, kde-format
+msgid "- A non-word character\n"
+msgstr "— није знак ријечи\n"
+
+#: characterswidget.cpp:110
+#, kde-format
+msgid "- A digit character\n"
+msgstr "— цифра\n"
+
+#: characterswidget.cpp:114
+#, kde-format
+msgid "- A non-digit character\n"
+msgstr "— не‑цифра\n"
+
+#: characterswidget.cpp:118
+#, kde-format
+msgid "- A space character\n"
+msgstr "— размак\n"
+
+#: characterswidget.cpp:122
+#, kde-format
+msgid "- A non-space character\n"
+msgstr "— не‑размак\n"
+
+#: characterswidget.cpp:137
+#, kde-format
+msgctxt "a range of characters"
+msgid "- from %1 to %2\n"
+msgstr "— од %1 до %2\n"
+
+#: characterswidget.cpp:145
+#, kde-format
+msgid "Any Character Except"
+msgstr "Било који знак осим"
+
+#: characterswidget.cpp:147
+#, kde-format
+msgid "One of Following Characters"
+msgstr "Један од сљедећих знакова"
+
+#: characterswidget.cpp:265
+#, kde-format
+msgid "Specify Characters"
+msgstr "Наведите знаке"
+
+#: characterswidget.cpp:275
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not match the characters specified here"
+msgstr "Не поклапај овдје наведене знаке"
+
+#: characterswidget.cpp:279
+#, kde-format
+msgid "Predefined Character Ranges"
+msgstr "Предефинисани знаковни опсези"
+
+#: characterswidget.cpp:283
+#, kde-format
+msgctxt "@option:check"
+msgid "A word character"
+msgstr "Знак ријечи"
+
+#: characterswidget.cpp:285
+#, kde-format
+msgctxt "@option:check"
+msgid "A digit character"
+msgstr "Цифра"
+
+#: characterswidget.cpp:287
+#, kde-format
+msgctxt "@option:check"
+msgid "A space character"
+msgstr "Размак"
+
+#: characterswidget.cpp:290
+#, kde-format
+msgctxt "@option:check"
+msgid "A non-word character"
+msgstr "Није знак ријечи"
+
+#: characterswidget.cpp:292
+#, kde-format
+msgctxt "@option:check"
+msgid "A non-digit character"
+msgstr "Не‑цифра"
+
+#: characterswidget.cpp:294
+#, kde-format
+msgctxt "@option:check"
+msgid "A non-space character"
+msgstr "Не‑размак"
+
+#: characterswidget.cpp:298
+#, kde-format
+msgid "Single Characters"
+msgstr "Појединачни знакови"
+
+#: characterswidget.cpp:310 characterswidget.cpp:331
+#, kde-format
+msgid "More Entries"
+msgstr "Више уноса"
+
+#: characterswidget.cpp:318
+#, kde-format
+msgid "Character Ranges"
+msgstr "Знаковни опсези"
+
+#: characterswidget.cpp:412
+#, kde-format
+msgid "From:"
+msgstr "Од:"
+
+#: characterswidget.cpp:419
+#, kde-format
+msgctxt "end of range"
+msgid "To:"
+msgstr "до:"
+
+#: charselector.cpp:49
+#, kde-format
+msgid "Normal Character"
+msgstr "Нормалан знак"
+
+#: charselector.cpp:49
+#, kde-format
+msgid "Unicode Char in Hex."
+msgstr "Знак уникода у хекс."
+
+#: charselector.cpp:49
+#, kde-format
+msgid "Unicode Char in Oct."
+msgstr "Знак уникода у окт."
+
+#: charselector.cpp:50
+#, kde-format
+msgid "The Bell Character (\\a)"
+msgstr "Звоно (\\a)"
+
+#: charselector.cpp:50
+#, kde-format
+msgid "The Form Feed Character (\\f)"
+msgstr "„Form Feed“ (\\f)"
+
+#: charselector.cpp:50
+#, kde-format
+msgid "The Line Feed Character (\\n)"
+msgstr "„Line Feed“ (\\n)"
+
+#: charselector.cpp:51
+#, kde-format
+msgid "The Carriage Return Character (\\r)"
+msgstr "„Carriage Return“ (\\r)"
+
+#: charselector.cpp:51
+#, kde-format
+msgid "The Horizontal Tab Character (\\t)"
+msgstr "Хоризонтални табулатор (\\t)"
+
+#: charselector.cpp:51
+#, kde-format
+msgid "The Vertical Tab Character (\\v)"
+msgstr "Вертикални табулатор (\\v)"
+
+#: compoundwidget.cpp:35
+#, kde-format
+msgid "&Title:"
+msgstr "&Наслов:"
+
+#: compoundwidget.cpp:41
+#, kde-format
+msgid "&Description:"
+msgstr "&Опис:"
+
+#: compoundwidget.cpp:47
+#, kde-format
+msgctxt "@option:check"
+msgid "&Automatically replace using this item"
+msgstr "&Аутоматски замјењуј користећи ову ставку"
+
+#: compoundwidget.cpp:50
+#, kde-format
+msgid ""
+"When the content of this box is typed in to the ASCII line,<br />this box "
+"will automatically be added around it,<br />if this check box is selected."
+msgstr ""
+"<html>Када се садржај ове кутије укуца у аски ред,<br/>кутија ће аутоматски "
+"бити додата око њега,<br/>ако је ова кућица попуњена.</html>"
+
+#: compoundwidget.cpp:115
+#, kde-format
+msgid "Configure Compound"
+msgstr "Подешавање сложеног региза"
+
+#: emacsregexpconverter.cpp:66
+#, kde-format
+msgid "Look ahead regular expressions not supported in Emacs style"
+msgstr "Регуларни изрази „поглед унапријед“ нису подржани у стилу Емакса"
+
+#: emacsregexpconverter.cpp:171
+#, kde-format
+msgid "Word boundary and non word boundary is not supported in Emacs syntax"
+msgstr ""
+"„Граница ријечи“ и „није граница ријечи“ нису подржане у синтакси Емакса"
+
+#: errormap.cpp:37
+#, kde-format
+msgid ""
+"Your regular expression is invalid, due to something preceding a 'line "
+"start'."
+msgstr ""
+"Ваш регуларни израз није исправан, због нечега што претходи „почетку реда“."
+
+#: errormap.cpp:38 errormap.cpp:49 errormap.cpp:60
+#, kde-format
+msgid "Regular Expression Error"
+msgstr "Грешка у регуларном изразу"
+
+#: errormap.cpp:48
+#, kde-format
+msgid ""
+"Your regular expression is invalid, due to something following a 'line end'."
+msgstr ""
+"Ваш регуларни израз није исправан, због нечега што слиједи иза „краја реда“."
+
+#: errormap.cpp:59
+#, kde-format
+msgid ""
+"Your regular expression is invalid. 'Look Ahead' regular expression must be "
+"the last sub expression."
+msgstr ""
+"Ваш регуларни израз није исправан. Регуларни израз „поглед унапријед“ мора "
+"да буде посљедњи подизраз."
+
+#: infopage.cpp:22
+#, kde-format
+msgctxt ""
+"Translators, feel free to add yourself in the text below, asking for a "
+"postcard ;-), also feel free to add a section saying <h2>Translators</h2>. "
+"Kind regards, and thanks for your work - Jesper."
+msgid ""
+"<h1>Regular Expression Editor</h1><p>What you are currently looking at is an "
+"editor for <i>Regular Expressions</i>.</p><p>The upper part in the middle is "
+"the editing area, the lower part is a verification window where you can try "
+"your regular expressions right away. The row of buttons is the editing "
+"actions. This is actually very similar to common drawing programs. Select an "
+"editing tool to start editing your regular expression, and press the mouse "
+"button in the editing area where you want this item inserted.</p><p>For a "
+"more detailed description of this editor see the <a href=\"doc://\">info "
+"pages</a></p><h2>What is a regular expression?</h2>If you do not know what a "
+"regular expression is, then it might be a good idea to read <a href=\"doc://"
+"whatIsARegExp\">the introduction to regular expressions</a>.<br />"
+msgstr ""
+"<h1>Уређивач регуларних израза</h1><p>Ово у шта тренутно гледате је уређивач "
+"за <i>регуларне изразе</i>.</p><p>Горњи дио у средини је област за "
+"уређивање, доњи дио је прозор за провјеру гдје одмах можете испробати ваш "
+"регуларни израз. Ред дугмади представља уређивачке радње. Ово је у ствари "
+"врло слично програмима за цртање. Изаберите уређивачку алатку да бисте "
+"почели да уређујете ваш регуларни израз, и кликните у област за уређивање "
+"гдје желите да се изабрана ставка унесе.</p><p>За детаљнији опис овог "
+"уређивача погледајте <a href=\"doc://\">инфо странице</a></p><h2>Шта је "
+"регуларни израз?</h2>Ако не знате шта је регуларни израз, можда је добра "
+"идеја да прочитате <a href=\"doc://whatIsARegExp\">увод у регуларне изразе</"
+"a>.<br />"
+
+#: KMultiFormListBox/ccp.cpp:58
+#, kde-format
+msgid "Cut"
+msgstr "Исијеци"
+
+#: KMultiFormListBox/ccp.cpp:59
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:59
+#, kde-format
+msgid "Copy"
+msgstr "Копирај"
+
+#: KMultiFormListBox/ccp.cpp:60
+#, kde-format
+msgid "Paste"
+msgstr "Налијепи"
+
+#: KMultiFormListBox/ccp.cpp:61
+#, kde-format
+msgid "Insert Blank"
+msgstr "Убаци празан елемент"
+
+#: KMultiFormListBox/kmultiformlistbox-multivisible.cpp:244
+#, kde-format
+msgid "Due to a bug, it is not possible to remove the last element."
+msgstr "Због грешке у програму, није могуће уклонити посљедњи елемент."
+
+#: KMultiFormListBox/kmultiformlistbox-multivisible.cpp:244
+#, kde-format
+msgid "Internal Error"
+msgstr "Унутрашња грешка"
+
+#: KMultiFormListBox/kmultiformlistbox-multivisible.cpp:266
+#, kde-format
+msgid "There is no element on the clipboard to paste in."
+msgstr "У клипборду нема елемента који би се налијепио."
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:46
+#, kde-format
+msgid "Edit"
+msgstr "Уреди"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:53
+#: userdefinedregexps.cpp:142
+#, kde-format
+msgid "Delete"
+msgstr "Обриши"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:66
+#, kde-format
+msgid "Up"
+msgstr "Горе"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:72
+#, kde-format
+msgid "Down"
+msgstr "Доље"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:152
+#, kde-format
+msgid "Delete item \"%1\"?"
+msgstr "Да ли да се обрише ставка „%1“?"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:152
+#, kde-format
+msgid "Delete Item"
+msgstr "Обриши ставку"
+
+#: KMultiFormListBox/kmultiformlistbox.h:63
+#, kde-format
+msgid "Add"
+msgstr "Додај"
+
+#: KMultiFormListBox/widgetwindow.cpp:35
+#, kde-format
+msgid "Widget Configuration"
+msgstr "Подешавање виџета"
+
+#: kregexpeditorprivate.cpp:47
+#, kde-format
+msgid "Compound regular expression:"
+msgstr "Сложени регуларни изрази:"
+
+#: kregexpeditorprivate.cpp:49
+#, kde-format
+msgid ""
+"In this window you will find predefined regular expressions. Both regular "
+"expressions you have developed and saved, and regular expressions shipped "
+"with the system."
+msgstr ""
+"У овом прозору ћете наћи предефинисане регуларне изразе. Ту спадају изрази "
+"које сте развили и сачували, као и они који су испоручени уз систем."
+
+#: kregexpeditorprivate.cpp:59
+#, kde-format
+msgid ""
+"In this window you will develop your regular expressions. Select one of the "
+"actions from the action buttons above, and click the mouse in this window to "
+"insert the given action."
+msgstr ""
+"У овом прозору развијате ваше регуларне изразе. Изаберите једну од радњи "
+"помоћу дугмади изнад, и кликните мишем у овај прозор да бисте убацили "
+"изабрану радњу."
+
+#: kregexpeditorprivate.cpp:68
+#, kde-format
+msgid ""
+"<p>Type in some text in this window, and see what the regular expression you "
+"have developed matches.</p><p>Each second match will be colored in red and "
+"each other match will be colored blue, simply so you can distinguish them "
+"from each other.</p><p>If you select part of the regular expression in the "
+"editor window, then this part will be highlighted - This allows you to "
+"<i>debug</i> your regular expressions</p>"
+msgstr ""
+"<p>Укуцајте неки текст у овом прозору и видјећете шта се поклапа са "
+"регуларним изразом који сте развили.</p><p>Поклапања ће бити обојена "
+"наизмјенично црвеном и плавом бојом, да бисте могли лако међусобно да их "
+"разликујете.</p><p>Ако изаберете дио регуларног израза у прозору за "
+"уређивање, онда ће тај дио бити истакнут. Ово вам омогућава да <i>исправљате "
+"грешке</i> у вашим регуларним изразима</p>"
+
+#: kregexpeditorprivate.cpp:109
+#, kde-format
+msgid "ASCII syntax:"
+msgstr "аски синтакса:"
+
+#: kregexpeditorprivate.cpp:123
+#, kde-format
+msgid ""
+"<p>This is the regular expression in ASCII syntax. You are likely only to be "
+"interested in this if you are a programmer, and need to develop a regular "
+"expression using QRegExp.</p><p>You may develop your regular expression both "
+"by using the graphical editor, and by typing the regular expression in this "
+"line edit.</p>"
+msgstr ""
+"<p>Ово је регуларни израз у аски синтакси. Вјероватно ће вас занимати само "
+"ако сте програмер и желите да развијете регуларни израз користећи QRegExp.</"
+"p><p>Регуларни израз можете развијати и помоћу графичког уређивача и "
+"уписивањем израза у овај ред.</p>"
+
+#: kregexpeditorprivate.cpp:347
+#, kde-format
+msgid "Could not open file '%1' for reading"
+msgstr "Фајл „%1“ није могао да се отвори за читање"
+
+#: kregexpeditorwindow.cpp:35
+#, kde-format
+msgctxt "@title:window"
+msgid "Regular Expression Editor"
+msgstr "Уређивач регуларних израза"
+
+#: kregexpeditorwindow.cpp:84
+#, kde-format
+msgid "Verify regular expression"
+msgstr "Провјери регуларни израз"
+
+#: kregexpeditorwindow.cpp:90
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Load text"
+msgstr "Учитај текст"
+
+#: kregexpeditorwindow.cpp:91
+#, kde-format
+msgid "Load text in the verifier window"
+msgstr "Учитај текст у прозор за провјеру"
+
+#: kregexpeditorwindow.cpp:101
+#, kde-format
+msgid "Verify on the Fly"
+msgstr "Провјери у лету"
+
+#: kregexpeditorwindow.cpp:108
+#, kde-format
+msgid "Toggle on-the-fly verification of regular expression"
+msgstr "Укључи/искључи провјеру регуларних израза у лету"
+
+#: kregexpeditorwindow.cpp:110
+#, kde-format
+msgid ""
+"Enabling this option will make the verifier update for each edit. If the "
+"verify window contains much text, or if the regular expression is either "
+"complex or matches a lot of time, this may be very slow."
+msgstr ""
+"Када је ова опција укључена, израз ће бити провјераван кад год га "
+"измијените. Ако прозор за провјеру садржи много текста, или је регуларни "
+"израз врло сложен и ради много поклапања, ово може бити јако споро."
+
+#: kregexpeditorwindow.cpp:115
+#, kde-format
+msgid "Match Greedy"
+msgstr "Поклапај похлепно"
+
+#: kregexpeditorwindow.cpp:122
+#, kde-format
+msgid "Toggle greedy matching when verifying the regular expression."
+msgstr "Укључи/искључи похлепно поклапање при провјери регуларног израза."
+
+#: kregexpeditorwindow.cpp:123
+#, kde-format
+msgid ""
+"When this option is enabled, the regular expression will be evaluated on a "
+"so-called greedy way."
+msgstr ""
+"Када је ова опција укључена, регуларни израз ће бити израчунаван на "
+"такозвани похлепни начин."
+
+#: kregexpeditorwindow.cpp:126
+#, kde-format
+msgctxt "@title:menu"
+msgid "RegExp Languages"
+msgstr "Језици региза"
+
+#: lookaheadwidget.cpp:39
+#, kde-format
+msgid "Pos. Look Ahead"
+msgstr "Поз. поглед унапријед"
+
+#: lookaheadwidget.cpp:41
+#, kde-format
+msgid "Neg. Look Ahead"
+msgstr "Нег. поглед унапријед"
+
+#: main.cpp:26
+#, kde-format
+msgid "RegExp Editor"
+msgstr "Уређивач региза"
+
+#: main.cpp:28
+#, kde-format
+msgid "Editor for Regular Expressions"
+msgstr "Уређивач регуларних израза"
+
+#: main.cpp:30
+#, kde-format
+msgid "(c) 2002-2003 Jesper K. Pedersen"
+msgstr "© 2002–2003, Јеспер Педерсен"
+
+#: main.cpp:31
+#, kde-format
+msgid "Laurent Montel"
+msgstr "Лорен Монтел"
+
+#: main.cpp:31
+#, kde-format
+msgid "Developer"
+msgstr "Програмер"
+
+#: main.cpp:32
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "@info:credit"
+msgid "Port to Qt6"
+msgstr "Преношење на КуТ 6"
+
+#: predefined/General/anything.regexp:5
+#, kde-format
+msgid "anything"
+msgstr "било шта"
+
+#: predefined/General/anything.regexp:6
+#, kde-format
+msgid "This regular expression matches anything."
+msgstr "Овај регуларни израз поклапа било шта."
+
+#: predefined/General/spaces.regexp:5
+#, kde-format
+msgid "spaces"
+msgstr "размаци"
+
+#: predefined/General/spaces.regexp:6
+#, kde-format
+msgid "Matches an arbitrary amount of whitespace."
+msgstr "Поклапа произвољан број празнина."
+
+#: qregexpparser.y:205
+#, kde-format
+msgid ""
+"<p>Back reference regular expressions are not supported.</p><p><tt>\\1</tt>, "
+"<tt>\\2</tt>, ... are <i>back references</i>, meaning they refer to previous "
+"matches. Unfortunately this is not supported in the current version of this "
+"editor.</p><p>In the graphical area the text <b>%1</b> has been inserted. "
+"This is however just a workaround to ensure that the application handles the "
+"regexp at all. Therefore, as soon as you edit the regular expression in the "
+"graphical area, the back reference will be replaced by matching the text <b>"
+"%2</b> literally.</p>"
+msgstr ""
+"<p>Регуларни изрази са повратним референцама нису подржани.</p><p><tt>\\1</"
+"tt>, <tt>\\2</tt>, ... јесу <i>повратне референце</i>, што значи да упућују "
+"на претходна поклапања. Нажалост, то није подржано у текућем издању овог "
+"уређивача.</p><p>У графичку област уметнут је текст <b>%1</b>. Ово је само "
+"заобилазно рјешење, да би програм уопште могао да рукује регизом. Зато ће, "
+"чим уредите регуларни израз у графичкој области, повратна референца бити "
+"замијењена дословним поклапањем текста <b>%2</b>.</p>"
+
+#: qregexpparser.y:214
+#, kde-format
+msgid "Back reference regular expressions not supported"
+msgstr "Регуларни изрази са повратним референцама нису подржани"
+
+#: regexpbuttons.cpp:36
+#, kde-format
+msgid "Selection tool"
+msgstr "Алатка за бирање"
+
+#: regexpbuttons.cpp:38
+#, kde-format
+msgid ""
+"<p>This will change the state of the editor to <i>selection state</i>.</"
+"p><p>In this state you will not be inserting <i>regexp items</i>, but "
+"instead select them. To select a number of items, press down the left mouse "
+"button and drag it over the items.</p><p>When you have selected a number of "
+"items, you may use cut/copy/paste. These functions are found in the right "
+"mouse button menu.</p>"
+msgstr ""
+"<p>Ово ће промијенити стање уређивача у <i>стање за бирање</i>.</p><p>У овом "
+"стању нећете убацивати <i>ставке региза</i>, већ ћете их бирати. Да бисте "
+"изабрали више ставки, држите притиснуто лијево дугме миша и превуците "
+"показивач преко ставки.</p><p>Када сте изабрали неколико ставки, можете "
+"користити исијеци/копирај/налијепи. Ове могућности налазе се у менију који "
+"се појављује притиском на десно дугме миша.</p>"
+
+#: regexpbuttons.cpp:49
+#, kde-format
+msgid "Text"
+msgstr "Текст"
+
+#: regexpbuttons.cpp:50
+#, kde-format
+msgid ""
+"<qt>This will insert a text field, where you may write text. The text you "
+"write will be matched literally. (i.e. you do not need to escape any "
+"characters)</qt>"
+msgstr ""
+"<qt>Ово ће убацити текстуално поље, гдје можете писати текст. Текст који "
+"упишете биће поклапан дословно (тј. не морате да избјегавате ниједан знак)</"
+"qt>"
+
+#: regexpbuttons.cpp:56
+#, kde-format
+msgid "A single character specified in a range"
+msgstr "Један знак из наведеног опсега"
+
+#: regexpbuttons.cpp:57
+#, kde-format
+msgid ""
+"<p>This will match a single character from a predefined range.</p><p>When "
+"you insert this widget a dialog box will appear, which lets you specify "
+"which characters this <i>regexp item</i> will match.</p>"
+msgstr ""
+"<p>Ово ће поклопити један знак из наведеног опсега.</p><p>Када убаците овај "
+"виџет, појавиће се дијалог у коме ћете моћи да наведете које знаке ће "
+"поклапати ова <i>ставка региза</i>.</p>"
+
+#: regexpbuttons.cpp:62
+#, kde-format
+msgid "Any character"
+msgstr "Било који знак"
+
+#: regexpbuttons.cpp:62
+#, kde-format
+msgid "<qt>This will match any single character</qt>"
+msgstr "<qt>Ово ће поклопити било који знак</qt>"
+
+#: regexpbuttons.cpp:67
+#, kde-format
+msgid "Repeated content"
+msgstr "Поновљени садржај"
+
+#: regexpbuttons.cpp:68
+#, kde-format
+msgid ""
+"<qt>This <i>regexp item</i> will repeat the <i>regexp items</i> it surrounds "
+"a specified number of times.<br />The number of times to repeat may be "
+"specified using ranges; e.g. it could be specified that it should match from "
+"2 to 4 times, that it should match exactly 5 times, or that it should match "
+"at least one time.<br />Examples:<br />If you specify that it should match "
+"<i>any</i> time, and the content it surrounds is <tt>abc</tt>, then this "
+"<i>regexp item</i> will match the empty string, the string <tt>abc</tt>, the "
+"string <tt>abcabc</tt>, the string <tt>abcabcabcabc</tt>, etc.</qt>"
+msgstr ""
+"<qt>Ова <i>ставка региза</i> ће поновити <i>ставке региза</i> које окружује "
+"наведени број пута.<br />Број понављања може бити задат помоћу опсега. Нпр. "
+"можете навести да треба да се поклапа 2 до 4 пута, да се поклапа тачно 5 "
+"пута, или бар једанпут.<br />Примјери:<br />Ако наведете да треба да се "
+"поклапа <i>било који</i> број пута, а обухваћен садржај је <tt>abc</tt>, "
+"онда ће ова <i>ставка региза</i> поклопити празну ниску, ниску <tt>abc</tt>, "
+"ниску <tt>abcabc</tt>, ниску <tt>abcabcabcabc</tt>, итд.</qt>"
+
+#: regexpbuttons.cpp:83
+#, kde-format
+msgid ""
+"<p>This <i>regexp item</i> will match any of its alternatives.</"
+"p><p>Alternatives are specified by placing <i>regexp items</i> on top of "
+"each other inside this widget.</p>"
+msgstr ""
+"<p>Ова <i>ставка региза</i> ће поклопити било коју од својих алтернатива.</"
+"p><p>Алтернативе се наводе постављањем <i>ставки региза</i> једне изнад "
+"друге у оквиру овог виџета.</p>"
+
+#: regexpbuttons.cpp:90
+#, kde-format
+msgid "Compound regexp"
+msgstr "Сложени региз"
+
+#: regexpbuttons.cpp:91
+#, kde-format
+msgid ""
+"<qt>This <i>regexp item</i> serves two purposes:<ul><li>It makes it possible "
+"for you to collapse a huge <i>regexp item</i> into a small box. This makes "
+"it easier for you to get an overview of large <i>regexp items</i>. This is "
+"especially useful if you load a predefined <i>regexp item</i> that you "
+"perhaps do not care about the inner workings of.</qt>"
+msgstr ""
+"<qt>Ова <i>ставка региза</i> има двије употребе:<ul><li>Чини могућим да "
+"сажмете огромну <i>ставку региза</i> у малу кутију, што вам олакшава преглед "
+"великих <i>ставки региза</i>. Ово је посебно корисно ако учитате "
+"предефинисану <i>ставку региза</i> и не желите да се бавите њеним унутрашњим "
+"функционисањем.</qt>"
+
+#: regexpbuttons.cpp:98
+#, kde-format
+msgid "Beginning of line"
+msgstr "Почетак реда"
+
+#: regexpbuttons.cpp:98
+#, kde-format
+msgid "<qt>This will match the beginning of a line.</qt>"
+msgstr "<qt>Ово ће поклопити почетак реда.</qt>"
+
+#: regexpbuttons.cpp:101
+#, kde-format
+msgid "End of line"
+msgstr "Крај реда"
+
+#: regexpbuttons.cpp:101
+#, kde-format
+msgid "<qt>This will match the end of a line.</qt>"
+msgstr "<qt>Ово ће поклопити крај реда.</qt>"
+
+#: regexpbuttons.cpp:106
+#, kde-format
+msgid "Word boundary"
+msgstr "Граница ријечи"
+
+#: regexpbuttons.cpp:107
+#, kde-format
+msgid ""
+"<qt>This asserts a word boundary (This part does not actually match any "
+"characters)</qt>"
+msgstr ""
+"<qt>Ово утврђује границу ријечи (овај дио у ствари не поклапа ниједан знак)</"
+"qt>"
+
+#: regexpbuttons.cpp:112
+#, kde-format
+msgid "Non Word boundary"
+msgstr "Није граница ријечи"
+
+#: regexpbuttons.cpp:113
+#, kde-format
+msgid ""
+"<qt>This asserts a non-word boundary (This part does not actually match any "
+"characters)</qt>"
+msgstr ""
+"<qt>Ово утврђује да ту није граница ријечи (овај дио у ствари не поклапа "
+"ниједан знак)</qt>"
+
+#: regexpbuttons.cpp:119
+#, kde-format
+msgid "Positive Look Ahead"
+msgstr "Позитиван поглед унапријед"
+
+#: regexpbuttons.cpp:120
+#, kde-format
+msgid ""
+"<qt>This asserts a regular expression (This part does not actually match any "
+"characters). You can only use this at the end of a regular expression.</qt>"
+msgstr ""
+"<qt>Ово утврђује регуларни израз (овај дио у ствари не поклапа ниједан "
+"знак). Ово можете користити само на крају регуларног израза.</qt>"
+
+#: regexpbuttons.cpp:126
+#, kde-format
+msgid "Negative Look Ahead"
+msgstr "Негативан поглед унапријед"
+
+#: regexpbuttons.cpp:127
+#, kde-format
+msgid ""
+"<qt>This asserts a regular expression that must not match (This part does "
+"not actually match any characters). You can only use this at the end of a "
+"regular expression.</qt>"
+msgstr ""
+"<qt>Ово утврђује регуларни израз који не смије да се поклапа (овај дио у "
+"ствари не поклапа ниједан знак). Ово можете користити само на крају "
+"регуларног израза.</qt>"
+
+#: regexpeditorwindow.cpp:203
+#, kde-format
+msgid "There is no selection."
+msgstr "Ништа није изабрано."
+
+#: regexpeditorwindow.cpp:203
+#, kde-format
+msgid "Missing Selection"
+msgstr "Недостаје избор"
+
+#: regexpeditorwindow.cpp:268
+#, kde-format
+msgid "There is no widget under cursor."
+msgstr "Нема виџета испод показивача."
+
+#: regexpeditorwindow.cpp:268
+#, kde-format
+msgid "Invalid Operation"
+msgstr "Неисправна операција"
+
+#: regexpeditorwindow.cpp:322
+#, kde-format
+msgid "C&ut"
+msgstr "&Исијеци"
+
+#: regexpeditorwindow.cpp:325
+#, kde-format
+msgid "&Copy"
+msgstr "&Копирај"
+
+#: regexpeditorwindow.cpp:328
+#, kde-format
+msgid "&Paste"
+msgstr "&Налијепи"
+
+#: regexpeditorwindow.cpp:333
+#, kde-format
+msgid "&Edit"
+msgstr "&Уреди"
+
+#: regexpeditorwindow.cpp:336
+#, kde-format
+msgid "&Save Regular Expression..."
+msgstr "&Сачувај регуларни израз..."
+
+#: regexpeditorwindow.cpp:376
+#, kde-format
+msgid "Name for Regular Expression"
+msgstr "Име за регуларни израз"
+
+#: regexpeditorwindow.cpp:376
+#, kde-format
+msgid "Enter name:"
+msgstr "Унесите име:"
+
+#: regexpeditorwindow.cpp:381
+#, kde-format
+msgid "Empty name is not supported"
+msgstr "Празно име није подржано"
+
+#: regexpeditorwindow.cpp:381
+#, kde-format
+msgid "Save Regular Expression"
+msgstr "Уписивање регуларног израза"
+
+#: regexpeditorwindow.cpp:390
+#, kde-format
+msgid "<p>Overwrite named regular expression <b>%1</b></p>"
+msgstr "<p>Да ли да се пребрише именовани регуларни израз <b>%1</b>?</p>"
+
+#: regexpeditorwindow.cpp:400
+#, kde-format
+msgid "Could not open file for writing: %1"
+msgstr "Фајл не може да се отвори за писање: %1"
+
+#: repeatregexp.cpp:47 repeatregexp.cpp:58
+#, kde-format
+msgid ""
+"<p>Value for attribute <b>%1</b> was not an integer for element <b>%2</b></"
+"p><p>It contained the value <b>%3</b></p>"
+msgstr ""
+"<p>Вриједност за атрибут <b>%1</b> није цјелобројна за елемент <b>%2</b></"
+"p><p>Вриједност атрибута је <b>%3</b></p>"
+
+#: repeatregexp.cpp:52 repeatregexp.cpp:63 textrangeregexp.cpp:136
+#: textregexp.cpp:42 widgetfactory.cpp:152 widgetfactory.cpp:183
+#: widgetfactory.cpp:192
+#, kde-format
+msgid "Error While Loading From XML File"
+msgstr "Грешка приликом читања из ИксМЛ фајла"
+
+#: repeatwidget.cpp:62
+#, kde-format
+msgid "Number of Times to Repeat Content"
+msgstr "Број понављања садржаја"
+
+#: repeatwidget.cpp:170
+#, kde-format
+msgid "Times to Match"
+msgstr "Број поклапања"
+
+#: repeatwidget.cpp:177
+#, kde-format
+msgctxt "@option:radio"
+msgid "Any number of times (including zero times)"
+msgstr "Било који број пута (укључујући и ниједном)"
+
+#: repeatwidget.cpp:184
+#, kde-format
+msgid "At least"
+msgstr "Барем"
+
+#: repeatwidget.cpp:185
+#, kde-format
+msgid "At most"
+msgstr "Највише"
+
+#: repeatwidget.cpp:186
+#, kde-format
+msgid "Exactly"
+msgstr "Тачно"
+
+#: repeatwidget.cpp:189
+#, kde-format
+msgctxt "@option:radio"
+msgid "From"
+msgstr "Од"
+
+#: repeatwidget.cpp:201
+#, kde-format
+msgid "to"
+msgstr "до"
+
+#: repeatwidget.cpp:209 repeatwidget.cpp:235
+#, kde-format
+msgid "time(s)"
+msgstr "пута"
+
+#: repeatwidget.cpp:285
+#, kde-format
+msgid "Repeated Any Number of Times"
+msgstr "Поновљено било који број пута"
+
+#: repeatwidget.cpp:287
+#, kde-format
+msgid "Repeated at Least 1 Time"
+msgid_plural "Repeated at Least %1 Times"
+msgstr[0] "Поновљено најмање %1 пут"
+msgstr[1] "Поновљено најмање %1 пута"
+msgstr[2] "Поновљено најмање %1 пута"
+msgstr[3] "Поновљено најмање једном"
+
+#: repeatwidget.cpp:289
+#, kde-format
+msgid "Repeated at Most 1 Time"
+msgid_plural "Repeated at Most %1 Times"
+msgstr[0] "Поновљено највише %1 пут"
+msgstr[1] "Поновљено највише %1 пута"
+msgstr[2] "Поновљено највише %1 пута"
+msgstr[3] "Поновљено највише једном"
+
+#: repeatwidget.cpp:291
+#, kde-format
+msgid "Repeated Exactly 1 Time"
+msgid_plural "Repeated Exactly %1 Times"
+msgstr[0] "Поновљено тачно %1 пут"
+msgstr[1] "Поновљено тачно %1 пута"
+msgstr[2] "Поновљено тачно %1 пута"
+msgstr[3] "Поновљено тачно једном"
+
+#: repeatwidget.cpp:293
+#, kde-format
+msgid "Repeated From %1 to %2 Times"
+msgstr "Поновљено од %1 до %2 пута"
+
+#: textrangeregexp.cpp:135
+#, kde-format
+msgid ""
+"<p>Invalid sub element to element <b>TextRange</b>. Tag was <b>%1</b></p>"
+msgstr "<p>Лош поделемент елемента <b>TextRange</b>. Ознака је <b>%1</b></p>"
+
+#: textregexp.cpp:42
+#, kde-format
+msgid "<p>Element <b>Text</b> did not contain any textual data.</p>"
+msgstr "<p>Елемент <b>Text</b> није садржао текстуалне податке.</p>"
+
+#: userdefinedregexps.cpp:55
+#, kde-format
+msgid "User Defined"
+msgstr "Кориснички дефинисано"
+
+#: userdefinedregexps.cpp:76
+#, kde-format
+msgid "general"
+msgstr "Опште"
+
+#: userdefinedregexps.cpp:90
+#, kde-format
+msgid "Could not open file for reading: %1"
+msgstr "Фајл није могао да се отвори за читање: %1"
+
+#: userdefinedregexps.cpp:100
+#, kde-format
+msgid "File %1 containing user defined regular expression contained an error"
+msgstr ""
+"Фајл %1, који садржи кориснички дефинисан регуларни израз, садржи грешку"
+
+#: userdefinedregexps.cpp:143
+#, kde-format
+msgid "Rename"
+msgstr "Преименуј"
+
+#: userdefinedregexps.cpp:184
+#, kde-format
+msgid "Rename Item"
+msgstr "Преименуј ставку"
+
+#: userdefinedregexps.cpp:184
+#, kde-format
+msgid "New name:"
+msgstr "Ново име:"
+
+#: userdefinedregexps.cpp:191
+#, kde-format
+msgid "<p>Overwrite named regular expression <b>%1</b>?</p>"
+msgstr "<p>Да ли да се пребрише именовани регуларни израз <b>%1</b>?</p>"
+
+#: userdefinedregexps.cpp:194
+#, kde-format
+msgid "Do Not Overwrite"
+msgstr "Немој да пребришеш"
+
+#: widgetfactory.cpp:152
+#, kde-format
+msgid "<p>Unknown tag while reading XML. Tag was <b>%1</b></p>"
+msgstr ""
+"<p>Нађена је непозната ознака приликом читања ИксМЛ‑а. Та ознака је <b>%1</"
+"b></p>"
+
+#: widgetfactory.cpp:174
+#, kde-format
+msgid "Error while loading regular expression from XML."
+msgstr "Грешка приликом учитавања регуларног израза из ИксМЛ‑а."
+
+#: widgetfactory.cpp:175
+#, kde-format
+msgid "Error While Loading Regular Expression From XML"
+msgstr "Грешка приликом учитавања регуларног израза из ИксМЛ‑а"
+
+#: widgetfactory.cpp:182
+#, kde-format
+msgid "<p>XML file did not contain a <b>%1</b> tag.</p>"
+msgstr "<p>ИксМЛ фајл не садржи ознаку <b>%1</b>.</p>"
+
+#: widgetfactory.cpp:189
+#, kde-format
+msgid ""
+"<p>Error while reading XML file. The element just below the tag <b>%1</b> "
+"was not an element.</p>"
+msgstr ""
+"<p>Грешка приликом читања ИксМЛ фајла. Елемент одмах испод ознаке <b>%1</b> "
+"није елемент.</p>"
+
+#: zerowidgets.cpp:60
+#, kde-format
+msgid ""
+"Any\n"
+"Character"
+msgstr ""
+"Било који\n"
+"знак"
+
+#: zerowidgets.cpp:73
+#, kde-format
+msgid ""
+"Line\n"
+"Start"
+msgstr ""
+"Почетак\n"
+"реда"
+
+#: zerowidgets.cpp:86
+#, kde-format
+msgid ""
+"Line\n"
+"End"
+msgstr ""
+"Крај\n"
+"реда"
+
+#: zerowidgets.cpp:99
+#, kde-format
+msgid ""
+"Word\n"
+"Boundary"
+msgstr ""
+"Граница\n"
+"ријечи"
+
+#: zerowidgets.cpp:112
+#, kde-format
+msgid ""
+"Non-word\n"
+"Boundary"
+msgstr ""
+"Није граница\n"
+"ријечи"
